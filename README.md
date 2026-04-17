@@ -40,3 +40,7 @@ npm start
 * Formulario para agregar tareas
 * Visualización de tareas en tarjetas
 
+## Demo en Playcode
+
+[Ver proyecto aquí](https://playcode.io/react-playground--019d9dc1-bc7f-754b-9970-70922c4c38a9)
+
