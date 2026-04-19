@@ -19,7 +19,7 @@ git clone https://github.com/chrisorellana960/To-Do-List-APP.git
 2. Entrar a la carpeta del proyecto:
 
 ```
-cd todo-app-react
+cd To-Do-List-APP
 ```
 
 3. Instalar dependencias:
