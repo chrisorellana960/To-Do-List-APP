@@ -2,6 +2,8 @@
 
 Aplicación web para gestionar tareas y metas personales, permitiendo agregar nombre, descripción y fecha límite.
 
+# SEMANA 1
+
 ## Tecnologías utilizadas
 
 * React
@@ -43,4 +45,15 @@ npm start
 ## Demo en Playcode
 
 [Ver proyecto aquí](https://playcode.io/react-playground--019d9dc1-bc7f-754b-9970-70922c4c38a9)
+
+# SEMANA 2
+
+Se implementó Redux Toolkit para el manejo del estado global, permitiendo agregar y eliminar tareas dinámamente. Se utilizó Redux DevTools para verificar el flujo de acciones y cambios de estado.
+
+## Funcionalidades
+
+- Agregar tareas
+- Eliminar tareas
+- Manejo de estado con Redux Toolkit
+- Visualización en tiempo real
 
