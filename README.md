@@ -57,3 +57,10 @@ Se implementó Redux Toolkit para el manejo del estado global, permitiendo agreg
 - Manejo de estado con Redux Toolkit
 - Visualización en tiempo real
 
+## Nota importante
+
+Para ver la implementación con Redux (Semana 2), debes cambiar a la rama correspondiente:
+
+```bash
+git checkout semana2
+
