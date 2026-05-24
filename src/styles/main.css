@@ -13,9 +13,15 @@
 
 .add-btn {
   margin-top: 15px;
-  width: 100%;
   border-radius: 10px;
   font-weight: bold;
+  height: 45px;
+  flex: 1;
+}
+
+.goal-btn {
+  background-color: green !important;
+  border: none !important;
 }
 
 .task-list {
