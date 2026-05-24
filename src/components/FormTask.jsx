@@ -1,36 +1,67 @@
 import React, { useState } from "react";
 import { Form, Button } from "react-bootstrap";
+
 import { useDispatch } from "react-redux";
-import { addTask } from "../features/tasks/tasksSlice";
+
+import { addTaskAsync } from "../features/tasks/tasksSlice";
+import { addGoalAsync } from "../features/tasks/goalsSlice";
 
 function FormTask() {
+
   const dispatch = useDispatch();
 
   const [name, setName] = useState("");
   const [description, setDescription] = useState("");
   const [date, setDate] = useState("");
 
-  const handleAdd = () => {
+  // LIMPIAR FORM
+  const clearForm = () => {
+    setName("");
+    setDescription("");
+    setDate("");
+  };
+
+  // ADD TASK
+  const handleAddTask = () => {
+
     if (!name || !description || !date) return;
 
     dispatch(
-      addTask({
+      addTaskAsync({
         name,
         description,
         date,
       })
     );
 
-    setName("");
-    setDescription("");
-    setDate("");
+    clearForm();
+  };
+
+  // ADD GOAL
+  const handleAddGoal = () => {
+
+    if (!name || !description || !date) return;
+
+    dispatch(
+      addGoalAsync({
+        name,
+        description,
+        date,
+      })
+    );
+
+    clearForm();
   };
 
   return (
     <div className="form-container">
+
       <Form>
+
+        {/* NAME */}
         <Form.Group>
           <Form.Label>Name</Form.Label>
+
           <Form.Control
             type="text"
             value={name}
@@ -38,8 +69,10 @@ function FormTask() {
           />
         </Form.Group>
 
+        {/* DESCRIPTION */}
         <Form.Group>
           <Form.Label>Description</Form.Label>
+
           <Form.Control
             type="text"
             value={description}
@@ -47,8 +80,10 @@ function FormTask() {
           />
         </Form.Group>
 
+        {/* DATE */}
         <Form.Group>
           <Form.Label>Due Date</Form.Label>
+
           <Form.Control
             type="date"
             value={date}
@@ -56,10 +91,27 @@ function FormTask() {
           />
         </Form.Group>
 
-        <Button className="add-btn" onClick={handleAdd}>
-          ADD GOAL
-        </Button>
+        {/* BOTONES */}
+        <div className="d-flex gap-2 mt-3">
+
+          <Button
+            className="add-btn"
+            onClick={handleAddTask}
+          >
+            ADD TASK
+          </Button>
+
+          <Button
+            className="add-btn goal-btn"
+            onClick={handleAddGoal}
+          >
+            ADD GOAL
+          </Button>
+
+        </div>
+
       </Form>
+
     </div>
   );
 }

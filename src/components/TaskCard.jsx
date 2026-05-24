@@ -1,19 +1,19 @@
 import React from "react";
 import { useDispatch } from "react-redux";
-import { deleteTask } from "../features/tasks/tasksSlice";
+import { deleteTaskAsync } from "../features/tasks/tasksSlice";
 
 function TaskCard({ task, index }) {
   const dispatch = useDispatch();
 
   return (
     <div className="task-card">
-      <h5>{task.name}</h5>
+      <h5>{task.title}</h5>
       <p>{task.description}</p>
-      <p>Due Date: {task.date}</p>
+      <p>Due Date: {task.deadline}</p>
 
       <button
         className="delete-btn"
-        onClick={() => dispatch(deleteTask(index))}
+        onClick={() => dispatch(deleteTaskAsync(task._id))}
       >
         Remove
       </button>
